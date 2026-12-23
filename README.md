@@ -1,68 +1,29 @@
+# Abdelkhalek Mammeri
 
-<div align="center">
+Multidisciplinary Engineer focused on Electronics, Embedded Systems, IoT, Industrial Automation, Smart Buildings, Systems Integration and Intelligent Software. Based in Algeria.
 
-<img src="https://readme-typing-svg.demolab.com?font=Changa+One&size=48&duration=2500&pause=900&color=8B5CF6&center=true&vCenter=true&width=800&height=90&lines=Abdelkhalek+Mammeri;Engineering+Beyond+Limits;Building+What's+Next" />
+## SE7ENX: a local-first smart-building hub
 
-**Multidisciplinary Engineer & Full-Stack IoT Developer**
+A self-hosted hub and web app for controlling building devices by touch, voice and hand gestures.
 
-Building intelligent systems at the intersection of hardware, software, automation, and AI.
+- **Hub:** Python, FastAPI and xknx, with adapters for KNX, Home Assistant and Shelly
+- **App:** Next.js, TypeScript and a 3D view in Three.js
+- **Security:** user roles, a list of allowed KNX addresses, an audit log and an emergency stop
+- **Status:** experimental. The [hardware test matrix](https://github.com/Ab40D/NEXORA/blob/main/docs/HARDWARE_TEST_MATRIX.md) separates what was tested on real devices from what was simulated.
 
-<br/>
+**[Code](https://github.com/Ab40D/NEXORA)** · **[Video](https://www.youtube.com/watch?v=jmIqzMuaxs8)** · **[3D simulation in your browser](https://se-7-enx-thirduni-demo.vercel.app)**
 
-<a href="https://github.com/Ab40D">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/abdelkhalekmammeri/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://se7en-bay.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://www.youtube.com/@abdelkhalekmammeri">
-  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
-</a>
+## Other projects
 
-<br/><br/>
+| Project | What it does |
+|---|---|
+| [KNX controller](https://github.com/Ab40D/se7enx-knx-controller) | Lighting and shutters over KNX, from a web page or by voice in Arabic, French and English, without a cloud service |
+| [ESP32-S3 edge node](https://github.com/Ab40D/smart-building-edge-node) | Firmware for a building sensor node, built in documented stages. The first stage is finished |
+| [Smart Room](https://github.com/Ab40D/Smart-Room-Management-System-prototype) | Final-year project: room occupancy with Arduino sensors and a live web page |
 
-### TECHNOLOGIES & TOOLS
+## Tools
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,threejs,fastapi,arduino,linux,docker,git,github,vscode&theme=dark" />
+**Buildings and devices:** KNX, Home Assistant, Shelly, ESP32, Arduino, C++<br>
+**Software:** Python, FastAPI, TypeScript, React, Next.js, Three.js, OpenCV, MediaPipe, Docker
 
-<br/><br/>
-
-### PROTOCOLS & INDUSTRIAL TECHNOLOGIES
-
-<a href="https://mqtt.org/">
-  <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=eclipse-mosquitto&logoColor=white" />
-</a>
-<a href="https://www.knx.org/">
-  <img src="https://img.shields.io/badge/KNX-005A9C?style=for-the-badge&logoColor=white" />
-</a>
-<a href="https://www.modbus.org/">
-  <img src="https://img.shields.io/badge/Modbus-E67E22?style=for-the-badge&logoColor=white" />
-</a>
-<a href="https://www.bacnet.org/">
-  <img src="https://img.shields.io/badge/BACnet-2563EB?style=for-the-badge&logoColor=white" />
-</a>
-<a href="https://www.home-assistant.io/">
-  <img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" />
-</a>
-<a href="https://nodered.org/">
-  <img src="https://img.shields.io/badge/Node--RED-8F0000?style=for-the-badge&logo=nodered&logoColor=white" />
-</a>
-<a href="https://www.plcopen.org/">
-  <img src="https://img.shields.io/badge/PLC%20%7C%20IEC%2061131-333333?style=for-the-badge&logoColor=white" />
-</a>
-
-<br/><br/>
-
-### ENGINEERING DOMAINS
-
-<img src="https://img.shields.io/badge/IoT-Connected%20Systems-8B5CF6?style=flat-square" />
-<img src="https://img.shields.io/badge/BMS-Smart%20Buildings-8B5CF6?style=flat-square" />
-<img src="https://img.shields.io/badge/Automation-Industrial%20Control-8B5CF6?style=flat-square" />
-<img src="https://img.shields.io/badge/AI-Computer%20Vision-A78BFA?style=flat-square" />
-<img src="https://img.shields.io/badge/3D-Digital%20Twins-A78BFA?style=flat-square" />
-<img src="https://img.shields.io/badge/Embedded-Hardware%20Integration-A78BFA?style=flat-square" />
-
-<br/><br>
+[LinkedIn](https://www.linkedin.com/in/abdelkhalekmammeri/) · [Website](https://se7en-bay.vercel.app/) · [YouTube](https://www.youtube.com/@abdelkhalekmammeri)
