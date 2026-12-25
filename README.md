@@ -26,4 +26,4 @@ A self-hosted hub and web app for controlling building devices by touch, voice a
 **Buildings and devices:** KNX, Home Assistant, Shelly, ESP32, Arduino, C++<br>
 **Software:** Python, FastAPI, TypeScript, React, Next.js, Three.js, OpenCV, MediaPipe, Docker
 
-[LinkedIn](https://www.linkedin.com/in/abdelkhalekmammeri/) · [Website]([https://se7en-bay.vercel.app/](https://portfolio4se7enx.vercel.app/)) · [YouTube](https://www.youtube.com/@abdelkhalekmammeri)
+[LinkedIn](https://www.linkedin.com/in/abdelkhalekmammeri/) · [Website]((https://portfolio4se7enx.vercel.app/)) · [YouTube](https://www.youtube.com/@abdelkhalekmammeri)
